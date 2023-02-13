@@ -1,5 +1,5 @@
 # ft_transcendence
-> Final common core project at School 42 Paris by: abesombe - ayzapata - esommier, students
+> Final common core project at 42 School Paris by: abesombe - ayzapata - esommier, students
 >
 > This project is an introduction to Web development
 
